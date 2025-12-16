@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rainwater Harvesting Tool</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>Rooftop Rainwater Harvesting Assessment</h1>
+
+<form action="/calculate" method="post">
+    <label>City</label>
+    <input type="text" name="city" required>
+
+    <label>Roof Area (sq.m)</label>
+    <input type="number" name="roof_area" required>
+
+    <label>Roof Type</label>
+    <select name="roof_type">
+        <option value="RCC">RCC</option>
+        <option value="Tiled">Tiled</option>
+        <option value="Metal">Metal</option>
+    </select>
+
+    <button type="submit">Assess</button>
+</form>
+
+</body>
+</html>
